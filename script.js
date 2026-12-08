@@ -618,16 +618,3 @@ async function hitungPengunjung(){
   }catch(e){ gagal(e); }
 }
 hitungPengunjung();
-
-const apiURL = "https://script.google.com/macros/s/AKfycbw7Y00ue1ljnk_X-OE8-6i3PYDYIBjsEvMeGTQmpa8hEkaPrXu7aNTlq8Pt56Z9Yx14/exec";
-
-fetch(apiURL)
-  .then(response => response.json())
-  .then(data => {
-    console.log(data); // Cek data di Console browser
-    data.forEach(buku => {
-      // Sesuaikan dengan struktur HTML web kamu
-      console.log(buku["Judul Buku"], "-", buku["Penulis/Pengarang"]);
-    });
-  })
-  .catch(error => console.error("Gagal mengambil data:", error));
