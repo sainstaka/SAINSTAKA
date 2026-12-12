@@ -380,23 +380,16 @@ dialog::backdrop{background:rgba(8,22,45,.6)}
 /* Slide sambutan: maskot Sitaka di samping teks */
 .slide.welcome{background:var(--navy);display:grid;grid-template-columns:minmax(0,52fr) minmax(0,48fr);align-items:center;isolation:isolate}
 .slide.welcome::before{background:none}
-/* Maskot Sitaka: gambar diam + gerak melayang pelan */
-.slide .welcome-mascot{position:relative;inset:auto;width:min(calc(100% - 40px),430px);height:auto;object-fit:contain;justify-self:center;align-self:center;margin-block:28px;filter:drop-shadow(0 16px 22px rgba(0,0,0,.22));mix-blend-mode:normal;transform-origin:50% 90%;animation:sitaka-float 6s ease-in-out infinite}
-.slide:not(.on) .welcome-mascot{animation-play-state:paused}
-@keyframes sitaka-float{
-  0%,100%{transform:translateY(0) rotate(0)}
-  50%{transform:translateY(-10px) rotate(-1.2deg)}
-}
+/* Maskot Sitaka: animasi ada di dalam gambar (sayap bergerak) */
+.slide .welcome-mascot{position:relative;inset:auto;width:min(calc(100% - 40px),430px);height:auto;object-fit:contain;justify-self:center;align-self:center;margin-block:28px;filter:drop-shadow(0 16px 22px rgba(0,0,0,.22));mix-blend-mode:normal}
+.slide .welcome-mascot-hp{display:none}
 @media (max-width:720px){
-  .slide.welcome{grid-template-columns:1fr;align-content:end;padding-bottom:84px}
-  .slide.welcome .slide-body{padding-bottom:22px}
-  .slide .welcome-mascot{width:min(44%,170px);margin-block:0;justify-self:end;margin-inline-end:clamp(20px,5vw,40px);animation-name:sitaka-float-hp}
-  /* Teks sambutan rata kiri di HP, supaya tidak ada celah lebar antarkata */
+  .slide.welcome{grid-template-columns:1fr;align-content:end}
+  .slide .welcome-mascot{display:none}
+  /* Di HP maskot menyatu dengan teks: teks membungkus maskot (seperti wrap text) */
+  .slide .welcome-mascot-hp{display:block;position:static;inset:auto;float:right;width:46%;max-width:190px;height:auto;object-fit:contain;margin:2px -6px 6px 10px;shape-outside:url(assets/maskot/sitaka.png);shape-image-threshold:.4;shape-margin:6px}
   .slide.welcome p{text-align:left}
-}
-@keyframes sitaka-float-hp{
-  0%,100%{transform:translateY(0)}
-  50%{transform:translateY(-6px)}
+  .slide.welcome p::after{content:"";display:block;clear:both}
 }
 
 /* ===================== HALAMAN TURUNAN ===================== */

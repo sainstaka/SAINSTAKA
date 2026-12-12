@@ -122,7 +122,7 @@ async function loadBooksFromSheet(){
           : 'Semester belum diisi';
       }
     }
-    const welcomeText = $('.welcome .slide-body p');
+    const welcomeText = $('.welcome .slide-body .welcome-text');
     if (welcomeText) welcomeText.textContent =
       'Jelajahi koleksi buku digital yang mendukung kebutuhan akademik mahasiswa Ilmu Perpustakaan dan Informasi Islam. Temukan berbagai referensi pembelajaran dari Semester 1 hingga Semester 7 dalam satu platform yang mudah diakses, lengkap dengan informasi bibliografi.';
   }catch(error){
@@ -162,10 +162,10 @@ function buildSlides(){
         <div class="slide-body">
           <span class="slide-date">Perpustakaan digital internal IPII</span>
           <h1>Temukan Referensi, Perluas Wawasan, Raih Pengetahuan</h1>
-          <p>Jelajahi koleksi buku digital yang mendukung kebutuhan akademik mahasiswa Ilmu Perpustakaan dan Informasi Islam. Temukan berbagai referensi pembelajaran dari Semester 1 hingga Semester 7 dalam satu platform yang mudah diakses, lengkap dengan informasi bibliografi.</p>
+          <p><img class="welcome-mascot-hp" src="assets/maskot/sitaka-anim.webp" onerror="this.onerror=null;this.src='assets/maskot/sitaka.png'" alt="" aria-hidden="true" width="460" height="490"><span class="welcome-text">Jelajahi koleksi buku digital yang mendukung kebutuhan akademik mahasiswa Ilmu Perpustakaan dan Informasi Islam. Temukan berbagai referensi pembelajaran dari Semester 1 hingga Semester 7 dalam satu platform yang mudah diakses, lengkap dengan informasi bibliografi.</span></p>
           <a class="slide-cta" href="koleksi.html">Telusuri koleksi</a>
         </div>
-        <img class="welcome-mascot" src="assets/maskot/sitaka.webp" onerror="this.onerror=null;this.src='assets/maskot/sitaka.png'" alt="Sitaka, maskot SAINSTAKA yang membawa buku" width="620" height="665">
+        <img class="welcome-mascot" src="assets/maskot/sitaka-anim.webp" onerror="this.onerror=null;this.src='assets/maskot/sitaka.png'" alt="Sitaka, maskot SAINSTAKA yang membawa buku" width="460" height="490">
       </article>`;
     return `
       <article class="slide" ${label} aria-hidden="true">
