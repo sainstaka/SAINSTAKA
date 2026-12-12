@@ -165,7 +165,7 @@ function buildSlides(){
           <p>Jelajahi koleksi buku digital yang mendukung kebutuhan akademik mahasiswa Ilmu Perpustakaan dan Informasi Islam. Temukan berbagai referensi pembelajaran dari Semester 1 hingga Semester 7 dalam satu platform yang mudah diakses, lengkap dengan informasi bibliografi.</p>
           <a class="slide-cta" href="koleksi.html">Telusuri koleksi</a>
         </div>
-        <img class="welcome-mascot" src="assets/maskot/sitaka-clean.gif" onerror="this.onerror=null;this.src='assets/maskot/SITAKA.gif'" alt="Sitaka, maskot SAINSTAKA yang membawa buku" width="640" height="360">
+        <img class="welcome-mascot" src="assets/maskot/sitaka.webp" onerror="this.onerror=null;this.src='assets/maskot/sitaka.png'" alt="Sitaka, maskot SAINSTAKA yang membawa buku" width="620" height="665">
       </article>`;
     return `
       <article class="slide" ${label} aria-hidden="true">
